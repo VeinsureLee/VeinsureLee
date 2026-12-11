@@ -1,22 +1,22 @@
 # Hi, I'm Veinsure Lee 👋
 
-I'm from **Shanxi, China**.
+I'm from **Shanxi, China**. I'm a first-year master's student in **Communication Engineering** at **Beijing University of Posts and Telecommunications (BUPT)**, where I earned my bachelor's degree in the same field.
 
-I'm a first-year master's student in **Communication Engineering** at **Beijing University of Posts and Telecommunications (BUPT)**, where I also completed my bachelor's degree in the same field.
-
-I'm currently working on **agent infrastructure**, **agent applications**, and **full-stack development**.
+I build **infrastructure and applications for AI agents**. I'm also exploring **reinforcement learning for robotics** and **world models**.
 
 ## What I'm Building
 
-- Agent infrastructure, with a focus on runtime environments, memory services, and CLI agents
-- Agent applications designed around practical workflows
-- Full-stack development, including my personal website, [veinsure.cn](https://veinsure.cn), which is currently under development
+- Agent runtimes, memory services, and command-line agents
+- Agent applications for everyday workflows
+- Full-stack projects, including my personal site at [veinsure.cn](https://veinsure.cn)
 
-An earlier web project I built during my second undergraduate year is available at [veinsurelee.github.io](https://veinsurelee.github.io).
+I publish the site to GitHub Pages from the [VeinsureLee.github.io repository](https://github.com/VeinsureLee/VeinsureLee.github.io).
 
-## Tools & Technologies I Use
+The blog I built in my second year of university is archived in [old-blog-backup](https://github.com/VeinsureLee/old-blog-backup).
 
-Technologies in each category are ordered by how frequently I use them, which also broadly reflects my current familiarity with them.
+## Languages and Tools
+
+Each row starts with the tools I use most often.
 
 <table>
   <thead>
@@ -67,25 +67,27 @@ Technologies in each category are ordered by how frequently I use them, which al
       <td>
         <img src="https://cdn.simpleicons.org/claudecode/D97757" width="22" alt="Claude Code" /> <code>Claude Code</code>&nbsp;
         <img src="https://pi.dev/logo-auto.svg" width="22" alt="Pi" /> <code>Pi</code>&nbsp;
-        <img src="https://api.iconify.design/logos:openai-icon.svg" width="22" alt="Codex" /> <code>Codex</code>
+        <img src="https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@9a9e08440e63dceb699a86fd0334f2fc4f0e998b/packages/static-svg/icons/codex-color.svg" width="22" alt="Codex" /> <code>Codex</code>
       </td>
     </tr>
   </tbody>
 </table>
 
-## Knowledge Domains
+## Technical Background
 
-- Mathematical Foundations of Reinforcement Learning
-- Backend Development
-- Algorithm Design and Research
-- Agent Infrastructure
+- Mathematical foundations of reinforcement learning
+- Backend development
+- Algorithm design and research
+- Agent infrastructure
 
-## Areas I'm Interested In
+## Research Interests
 
-- **AI Foundations & Infrastructure:** LLM training methods and deep reinforcement learning
-- **Agent Infrastructure:** runtime environments, memory services, and CLI agents
-- **Computer Science:** backend development, computer graphics, and algorithms
-- **Mathematics**
+- **Reinforcement learning for robotics**, especially how robots learn control policies
+- **World models** that help agents predict what happens next so they can plan their actions
+- Deep reinforcement learning
+- Training methods for large language models
+
+I'm also interested in backend development, computer graphics, algorithms, and mathematics.
 
 ## Contribution Activity
 
@@ -98,7 +100,7 @@ Technologies in each category are ordered by how frequently I use them, which al
 
 ## Contact
 
-- **Email:** [leeveinsure@gmail.com](mailto:leeveinsure@gmail.com)
-- **Personal Website:** [veinsure.cn](https://veinsure.cn) — currently under development
+- [leeveinsure@gmail.com](mailto:leeveinsure@gmail.com)
+- [veinsure.cn](https://veinsure.cn)
 
-If you're interested in building the website with me, feel free to get in touch.
+Feel free to email me if you'd like to work on the site together.
